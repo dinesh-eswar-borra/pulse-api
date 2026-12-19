@@ -331,15 +331,19 @@ GitHub Actions is configured to repeat installation, testing, linting, and build
 
 ## AI-Assisted Development Experience
 
-The Frigga Cloud Code0 VS Code extension was used for three genuine development activities:
+I used the Frigga Cloud Code0 VS Code extension
+during three stages of development. Its recommendations
+were independently evaluated before implementation.
 
-1. Architecture and implementation planning review.
-2. Backend monitoring security and reliability review.
-3. Frontend reliability and chart accuracy review.
+| Activity | How Code0 helped | Independent verification | Final outcome |
+|---|---|---|---|
+| Architecture and planning | Reviewed the MERN architecture, authentication, monitoring and database design. | Compared recommendations against assessment requirements and validated functionality through API requests and integration tests. | Established a modular architecture and structured implementation plan. |
+| Backend security and reliability | Identified network validation and monitoring reliability improvements. | Verified IP validation, DNS pinning, redirect handling, request deadlines and concurrency behavior. | Improved network security and increased automated test coverage from 13 to 60 passing tests. |
+| Frontend reliability | Reviewed request cancellation, chart accuracy, loading states and accessibility. | Verified actual monitoring gaps, existing request handling and frontend behavior. | Improved chart accuracy, request cancellation, refresh feedback and chart accessibility. Frontend build and lint passed. |
 
-Code0 recommendations were evaluated independently against the source code, library behavior, automated tests, and observed application results rather than being accepted automatically.
-
-The detailed review process, accepted recommendations, rejected recommendations, and verification evidence are documented in [Code0 Experience](docs/code0-experience.md).
+Detailed findings, accepted and rejected recommendations,
+and verification evidence are available in
+[Code0 Development Experience](docs/code0-experience.md).
 
 ## Known Limitations
 
